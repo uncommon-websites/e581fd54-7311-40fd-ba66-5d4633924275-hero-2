@@ -1,0 +1,2 @@
+# e581fd54-7311-40fd-ba66-5d4633924275-hero-2
+Hero section variant 2 for e581fd54-7311-40fd-ba66-5d4633924275
